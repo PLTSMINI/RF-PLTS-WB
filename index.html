@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RF PLTS - Panduan PLTS Online</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+:root{--primary:#f39c12;--dark:#2c3e50;--light:#f8f9fa;--whatsapp:#25D366}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth}
+body{color:#333;line-height:1.7}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1rem 5%;background:#fff;position:fixed;width:100%;top:0;z-index:1000;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+.logo{font-size:1.5rem;font-weight:700;color:var(--dark)}
+.logo span{color:var(--primary)}
+.nav-menu{display:flex;gap:1.5rem;align-items:center}
+.nav-link{font-weight:500;color:var(--dark);transition:0.3s}
+.nav-link:hover{color:var(--primary)}
+.btn-wa{background-color:var(--whatsapp);color:#fff;padding:0.5rem 1rem;border-radius:50px;font-weight:600;display:flex;align-items:center;gap:5px}
+.btn-komunitas{background-color:#0078D4;color:#fff;padding:0.5rem 1rem;border-radius:50px;font-weight:600;display:flex;align-items:center;gap:5px}
+.mobile-menu-btn{display:none}
+.hero{height:90vh;background:linear-gradient(rgba(44,62,80,0.7),rgba(44,62,80,0.7)),url('https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1950');background-size:cover;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding:0 20px;margin-top:60px}
+.hero h1{font-size:3rem;margin-bottom:1rem}
+.hero span{color:var(--primary)}
+.hero p{font-size:1.2rem;margin-bottom:2rem;max-width:700px;margin:0 auto 2rem}
+.btn-hero{padding:1rem 2rem;background:var(--primary);color:#fff;border-radius:50px;font-weight:600;display:inline-block;margin:5px}
+.btn-hero:hover{background:#e67e22}
+.section{padding:5rem 5%}
+.title{text-align:center;margin-bottom:3rem}
+.title h2{font-size:2.2rem;color:var(--dark);margin-bottom:10px}
+.title p{color:#666}
+.garis{width:60px;height:4px;background:var(--primary);margin:10px auto}
+.bg-light{background:#f8f9fa}
+.about{flex-wrap:wrap;gap:3rem;display:flex;justify-content:center}
+.about img{border-radius:15px;box-shadow:0 10px 30px rgba(0,0,0,0.1)}
+.about>div{flex:1;min-width:300px}
+.about h3{font-size:1.8rem;color:var(--dark);margin-bottom:1rem}
+.about p{margin-bottom:1rem}
+.info{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));display:grid;gap:2rem}
+.card{background:#fff;padding:2rem;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,0.05);border-top:4px solid var(--primary)}
+.card h3{color:var(--dark);margin-bottom:1rem}
+.card ul{padding-left:1.2rem;margin-top:1rem}
+.card li{margin-bottom:0.5rem}
+.table{overflow-x:auto;background:#fff;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,0.05);padding:1rem}
+table{width:100%;border-collapse:collapse}
+th,td{padding:1rem;text-align:left;border-bottom:1px solid #eee}
+th{background:var(--dark);color:#fff}
+.batt{flex-wrap:wrap;gap:2rem;display:flex;justify-content:center;margin-top:2rem}
+.batt-card{background:#fff;padding:2rem;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,0.05);width:300px}
+.batt-header{text-align:center;margin-bottom:1rem;padding-bottom:1rem;border-bottom:2px solid #eee}
+.batt li{padding:0.5rem 0;border-bottom:1px solid #eee;display:flex;justify-content:space-between}
+.box{background:#e8f6f3;border:1px solid #25D366;padding:1.5rem;border-radius:10px;margin-top:2rem;text-align:center}
+.grid{grid-template-columns:repeat(auto-fit,minmax(250px,1fr));display:grid;gap:1.5rem}
+.item{position:relative;overflow:hidden;border-radius:10px;height:250px}
+.item img{width:100%;height:100%;object-fit:cover;transition:0.3s}
+.item:hover img{transform:scale(1.1)}
+.over{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,0.8));color:#fff;padding:1rem}
+.komunitas{background:linear-gradient(135deg,#2c3e50,#3498db);color:#fff;text-align:center;padding:4rem 5%}
+.kom-card{background:rgba(255,255,255,0.1);padding:2rem;border-radius:15px;max-width:600px;margin:0 auto}
+.kom-card h3{font-size:1.8rem;margin-bottom:1rem}
+.btn-group{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:1.5rem}
+.btn-kom{background:#0078D4;color:#fff;padding:1rem 2rem;border-radius:50px;font-weight:600;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.btn-kom:hover{background:#005a9e}
+.btn-wa-kom{background:#25D366;color:#fff;padding:1rem 2rem;border-radius:50px;font-weight:600;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.btn-wa-kom:hover{background:#128C7E}
+.contact{background:var(--dark);color:#fff;padding:3rem;border-radius:20px;text-align:center;margin:0 5%}
+footer{background:#222;color:#ccc;text-align:center;padding:2rem}
+@media (max-width:768px){
+.nav-menu{display:none}
+.mobile-menu-btn{display:block;cursor:pointer;font-size:1.5rem}
+.nav-menu.mobile-active{display:flex;flex-direction:column;position:absolute;top:60px;left:0;width:100%;background:#fff;padding:1rem;box-shadow:0 5px 10px rgba(0,0,0,0.1)}
+.hero h1{font-size:2rem}
+.batt-card{width:100%}
+.btn-group{flex-direction:column;align-items:center}
+}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">RF <span>PLTS</span></div>
+<div class="mobile-menu-btn" onclick="toggleMenu()"><i class="fas fa-bars"></i></div>
+<ul class="nav-menu" id="navMenu">
+<li><a href="#home" class="nav-link">Beranda</a></li>
+<li><a href="#tentang" class="nav-link">Tentang</a></li>
+<li><a href="#info" class="nav-link">Info Penting</a></li>
+<li><a href="#kalkulasi" class="nav-link">Kalkulasi</a></li>
+<li><a href="#galeri" class="nav-link">Galeri</a></li>
+<li><a href="#komunitas" class="nav-link">Komunitas</a></li>
+<li><a href="https://wa.me/6285601350515" class="btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> Hubungi</a></li>
+</ul>
+</nav>
+<header id="home" class="hero">
+<div>
+<h1>Mau Bikin PLTS?<br><span>Kami Arahkan Secara Online!</span></h1>
+<p>Tidak perlu bingung mulai dari mana. Kami bantu Anda belajar merakit dan membuat PLTS sendiri dengan panduan yang mudah.</p>
+<a href="#tentang" class="btn-hero">Tentang Kami</a>
+<a href="https://wa.me/6285601350515" class="btn-hero" style="background:#fff;color:var(--dark)">Konsultasi Gratis</a>
+</div>
+</header>
+<section id="tentang" class="section">
+<div class="title"><h2>Tentang RF PLTS</h2><div class="garis"></div></div>
+<div class="about">
+<div><img src="foto-anda.jpeg" alt="Tentang"></div>
+<div><h3>Siapa RF PLTS?</h3>
+<p>Halo! Saya RF, pendiri RF PLTS. Saya adalah penghobi energi terbarukan yang ingin berbagi pengalaman cara membuat PLTS secara mandiri.</p>
+<p>Saya <b>tidak menyediakan jasa pasang</b>. Fokus saya adalah <b>membimbing dan mengarahkan</b> Anda yang ingin belajar merakit PLTS sendiri.</p>
+<p>Mari belajar bersama menuju kemandirian energi!</p>
+</div></div>
+</section>
+<section id="info" class="section bg-light">
+<div class="title"><h2>Info Penting Sebelum Bikin PLTS</h2><p>DC vs AC, dan spesifikasi minimal.</p><div class="garis"></div></div>
+<div class="info">
+<div class="card"><h3><i class="fas fa-bolt"></i> PLTS DC vs AC</h3><p><b>PLTS DC:</b></p><ul><li>Arus searah, tidak perlu inverter</li><li>Cocok lampu DC, kipas DC, charge HP</li><li>Lebih hemat energi</li><li>Cocok pemula</li></ul><br><p><b>PLTS AC:</b></p><ul><li>Arus bolak-balik, wajib inverter</li><li>Cocok TV, kipas, rice cooker</li><li>Rugi energi 10-20%</li></ul></div>
+<div class="card"><h3><i class="fas fa-tools"></i> Spesifikasi Minimal</h3><p><b>PLTS DC:</b></p><ul><li>Panel: Min 10WP</li><li>Baterai: 12V(7Ah)</li><li>Controller: Wajib</li><li>Tanpa Inverter</li></ul><br><p><b>PLTS AC:</b></p><ul><li>Panel: Min 100WP</li><li>Baterai: 12V 50Ah</li><li>Inverter: Wajib</li><li>Controller: Wajib</li></ul></div>
+</div>
+</section>
+<section id="kalkulasi" class="section">
+<div class="title"><h2>Kalkulasi Daya PLTS</h2><p>Energi per hari (kelipatan 10WP).</p><div class="garis"></div></div>
+<div class="table"><table>
+<tr><th>Panel</th><th>Energi/Hari</th><th>Rekomendasi Baterai</th><th>Alat</th></tr>
+<tr><td>10 WP</td><td>~50 Wh</td><td>12V 7Ah</td><td>1 LED 5W</td></tr>
+<tr><td>20 WP</td><td>~100 Wh</td><td>12V 12Ah</td><td>2 LED 5W</td></tr>
+<tr><td>30 WP</td><td>~150 Wh</td><td>12V 17Ah</td><td>3 LED 5W</td></tr>
+<tr><td>40 WP</td><td>~200 Wh</td><td>12V 22Ah</td><td>4 LED 5W</td></tr>
+<tr><td>50 WP</td><td>~250 Wh</td><td>12V 26Ah</td><td>5 LED 5W</td></tr>
+<tr><td>60 WP</td><td>~300 Wh</td><td>12V 30Ah</td><td>6 LED 5W</td></tr>
+<tr><td>70 WP</td><td>~350 Wh</td><td>12V 35Ah</td><td>7 LED 5W</td></tr>
+<tr><td>80 WP</td><td>~400 Wh</td><td>12V 40Ah</td><td>8 LED 5W</td></tr>
+<tr><td>90 WP</td><td>~450 Wh</td><td>12V 45Ah</td><td>9 LED 5W</td></tr>
+<tr><td>100 WP</td><td>~500 Wh</td><td>12V 50Ah</td><td>10 LED 5W</td></tr>
+</table></div>
+
+<div class="title" style="margin-top:3rem"><h2>Perbandingan Baterai (Termurah - Termahal)</h2><div class="garis"></div></div>
+<div class="batt">
+<div class="batt-card"><div class="batt-header"><h3><i class="fas fa-car-battery"></i> Aki Kering (MF)</h3></div><ul><li><span>Harga:</span> <span>Rp 150rb - 300rb</span></li><li><span>Umur:</span> <span>1-2 Tahun</span></li><li><span>Perawatan:</span> <span>Sedikit</span></li><li><span>Berat:</span> <span>Berat</span></li><li><span>Discharge:</span> <span>50%</span></li></ul></div>
+<div class="batt-card"><div class="batt-header"><h3><i class="fas fa-water"></i> Aki Basah (Gel)</h3></div><ul><li><span>Harga:</span> <span>Rp 150rb - 400rb</span></li><li><span>Umur:</span> <span>2-3 Tahun</span></li><li><span>Perawatan:</span> <span>Banyak (isi air)</span></li><li><span>Berat:</span> <span>Sangat Berat</span></li><li><span>Discharge:</span> <span>50%</span></li></ul></div>
+<div class="batt-card"><div class="batt-header"><h3><i class="fas fa-bolt"></i> Lithium </h3></div><ul><li><span>Harga:</span> <span>Rp 100rb - 2jt</span></li><li><span>Umur:</span> <span>3-5 Tahun</span></li><li><span>Perawatan:</span> <span>Minim</span></li><li><span>Berat:</span> <span>Ringan</span></li><li><span>Discharge:</span> <span>80%</span></li></ul></div>
+<div class="batt-card"><div class="batt-header"><h3><i class="fas fa-cube"></i> Lifepo4</h3></div><ul><li><span>Harga:</span> <span>Rp 200rb - 3jt</span></li><li><span>Umur:</span> <span>5-10 Tahun</span></li><li><span>Perawatan:</span> <span>Minim</span></li><li><span>Berat:</span> <span>Ringan</span></li><li><span>Discharge:</span> <span>80-100%</span></li></ul></div>
+</div>
+<div class="box"><h4><i class="fas fa-check-circle"></i> Rekomendasi: Untuk pemula mulai dari <b>Aki Kering</b> (termurah). Jika punya budget lebih dan ingin jangka panjang, pilih <b>LiFePO4</b>.</h4></div>
+</section>
+
+<section id="galeri" class="section bg-light">
+<div class="title"><h2>Galeri Hasil Bimbingan</h2><p>Dokumentasi PLTS pengguna yang kami bimbing.</p><div class="garis"></div></div>
+<div class="grid">
+<div class="item"><img src="galeri-1.jpeg" alt="PLTS 1"><div class="over"><h4>PLTS 100WP</h4><p>PLTS MINI</p></div></div>
+<div class="item"><img src="contoh plts3.jpeg" alt="PLTS 2"><div class="over"><h4>PLTS 10WP</h4><p>PLTS MINI</p></div></div>
+<div class="item"><img src="contoh plts.jpeg" alt="PLTS 3"><div class="over"><h4>PLTS 10WP</h4><p>PLTS MINI</p></div></div>
+<div class="item"><img src="plts5v.jpeg" alt="PLTS 4"><div class="over"><h4>PLTS 5 volt</h4><p>PLTS MINI</p></div></div>
+</div>
+</section>
+
+<section id="komunitas" class="komunitas">
+<div class="title"><h2 style="color:#fff">Gabung Komunitas PLTS</h2><p style="color:#eee">Belajar bareng, tukar pengalaman, dan berbagi info menarik.</p><div class="garis" style="background:#fff"></div></div>
+<div class="kom-card">
+<h3><i class="fas fa-users"></i> Komunitas Pembelajaran PLTS</h3>
+<p>Bergabung dengan komunitas pencinta energi terbarukan dari seluruh Indonesia. Diskusi gratis, berbagi pengalaman, dan tips & trick menarik.</p>
+<div class="btn-group">
+<a href="https://chat.whatsapp.com/CsrZiCPH9dtIdcILUaOP0o" class="btn-kom" target="_blank">
+<i class="fab fa-whatsapp"></i> Gabung Grup WhatsApp
+</a>
+<a href="https://www.tiktok.com/@story_sound.mini?_r=1&_t=ZS-946NokLZKsv" class="btn-kom" style="background:#000000" target="_blank">
+<i class="fab fa-tiktok"></i> Follow TikTok
+</a>
+<a href="https://youtube.com/@rfplts?si=Ff3E73EqX1N2Iizr" class="btn-kom" style="background:#FF0000" target="_blank">
+<i class="fab fa-youtube"></i> Subscribe YouTube
+</a>
+<a href="https://www.roblox.com/share?code=bf6f536e5a12b643aaff201826f5b517&type=ExperienceDetails&stamp=1771663667461" class="btn-kom" style="background:#59C9F7" target="_blank">
+<i class="fas fa-gamepad"></i> Gabung PLTSku di Roblox
+</a>
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="contact">
+<h3>Siap Membuat PLTS?</h3>
+<p>Konsultasi gratis! Klik tombol di bawah untuk chat WhatsApp.</p>
+<br>
+<a href="https://wa.me/6285601350515" class="btn-hero" style="background:#fff;color:var(--dark)">
+<i class="fab fa-whatsapp"></i> Hubungi Kami
+</a>
+</div>
+</section>
+
+<footer>
+<p>&copy; 2026 RF PLTS - Membimbing Anda Membuat PLTS.</p>
+<p>Dibuat dengan <i class="fas fa-heart" style="color:red"></i> untuk Indonesia</p>
+</footer>
+
+<script>
+function toggleMenu(){var menu=document.getElementById("navMenu");menu.classList.toggle("mobile-active")}
+</script>
+</body>
+</html>
